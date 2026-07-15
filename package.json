@@ -1,4 +1,5 @@
 {
+	"name": "obsidian-docxer-plus",
 	"main": "src/main.js",
 	"scripts": {
 		"dev": "node esbuild.config.mjs",

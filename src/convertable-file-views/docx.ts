@@ -8,7 +8,7 @@ import MimeUtils from "src/utils/mime-utils"
 import DocxerPlugin from "src/main"
 
 export default class DocxFileView extends ConvertibleFileView {
-  static readonly VIEW_TYPE_ID = "docx-view"
+  static readonly VIEW_TYPE_ID = "docxer-plus-docx-view"
 
   getViewType(): string {
     return DocxFileView.VIEW_TYPE_ID
